@@ -942,6 +942,7 @@ DOMAIN,robloxcorp.s.llnwi.net
 #include:snk
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 #end include:snk
 #include:steam
