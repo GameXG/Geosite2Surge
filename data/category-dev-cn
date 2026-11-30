@@ -115,6 +115,7 @@ DOMAIN-SUFFIX,jinglingbiaozhu.com
 #include:gitee
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 #end include:gitee
 
 DOMAIN-SUFFIX,oschina.net
