@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,hoopchina.com.cn
 DOMAIN-SUFFIX,hupu.com
 DOMAIN-SUFFIX,hupucdn.com
 DOMAIN-SUFFIX,shihuo.cn
+DOMAIN-SUFFIX,shihuocdn.cn
 #end include:hupu
 #include:meipian
 # 美篇
@@ -118,6 +119,7 @@ DOMAIN-SUFFIX,tieba.com
 
 # 百合网
 DOMAIN-SUFFIX,baihe.com
+DOMAIN-SUFFIX,vipbaihe.com
 
 # 杭州蛋蛋语音科技有限公司
 DOMAIN-SUFFIX,dandan818.com
@@ -143,6 +145,7 @@ DOMAIN-SUFFIX,zuiyou.tv
 
 # 世纪佳缘
 DOMAIN-SUFFIX,jiayuan.com
+DOMAIN-SUFFIX,jyimg.com
 
 # 脉脉
 DOMAIN-SUFFIX,maimai.cn
