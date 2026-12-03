@@ -925,6 +925,7 @@ RULE-SET,https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/
 | meizu | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/meizu |
 | messenger | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/messenger |
 | meta | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/meta |
+| meta-ai | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/meta-ai |
 | metabrainz | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/metabrainz |
 | metacritic | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/metacritic |
 | metart | https://raw.githubusercontent.com/GameXG/Geosite2Surge/refs/heads/main/data/metart |

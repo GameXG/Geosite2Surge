@@ -666,6 +666,8 @@ DOMAIN-SUFFIX,graph-fallback.instagram.com
 #end include:instagram
 #include:messenger
 #end include:messenger
+#include:meta-ai
+#end include:meta-ai
 #include:oculus
 #end include:oculus
 #include:threads

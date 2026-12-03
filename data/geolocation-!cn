@@ -194,6 +194,16 @@ DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 #end include:manus
+#include:meta-ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai
+#end include:meta-ai
 #include:openai
 # Main domain
 DOMAIN-SUFFIX,chat.com
@@ -288,12 +298,6 @@ DOMAIN-SUFFIX,typesafe.ai
 # Kimi/Moonshot
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,moonshot.ai
-
-# Meta
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,muse.ai
 
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,anythingllm.com
@@ -10911,12 +10915,6 @@ DOMAIN-SUFFIX,c-span.org
 DOMAIN-SUFFIX,c-spanvideo.org
 #end include:c-span
 #include:cbs
-# https://www.iana.org/domains/root/db/cbs.html
-# cbs (Revoked)
-
-# https://www.iana.org/domains/root/db/showtime.html
-# showtime (Revoked)
-
 DOMAIN-SUFFIX,cbs.com
 DOMAIN-SUFFIX,cbscorporation.com
 DOMAIN-SUFFIX,cbsi.com
@@ -12312,9 +12310,6 @@ DOMAIN-SUFFIX,skysportsracing.com
 DOMAIN-SUFFIX,cn-cdn1.skymansion.net
 #end include:sky
 #include:theguardian
-# All .theguardian domains
-# theguardian (never delegated)
-
 DOMAIN-SUFFIX,dev-guardianapis.com
 DOMAIN-SUFFIX,dev-theguardian.com
 DOMAIN-SUFFIX,gu-web.net
@@ -22760,9 +22755,6 @@ DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ads.youtube.com
 #end include:youtube
 
-# All .and domains
-# and (TLD application withdrawn by Google)
-
 # All .chrome domains
 DOMAIN-SUFFIX,chrome
 
@@ -29212,6 +29204,16 @@ DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,nbabot.net
 #end include:messenger
+#include:meta-ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai
+#end include:meta-ai
 #include:oculus
 DOMAIN-SUFFIX,binoculus.com
 DOMAIN-SUFFIX,buyoculus.com
@@ -29254,12 +29256,7 @@ DOMAIN-SUFFIX,whatsappbrand.com
 #end include:whatsapp
 
 DOMAIN-SUFFIX,atmeta.com
-DOMAIN-SUFFIX,llama.com
-DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,muse.ai
 #end include:meta
 #include:microsoft
 #include:azure
@@ -32008,12 +32005,6 @@ DOMAIN-SUFFIX,huanghuagang.org
 DOMAIN-SUFFIX,lavteam.org
 #end include:lavteam
 #include:mcdonalds
-# https://www.iana.org/domains/root/db/mcd.html
-# mcd (Revoked)
-
-# https://www.iana.org/domains/root/db/mcdonalds.html
-# mcdonalds (Revoked)
-
 # McDonald's Australia
 DOMAIN-SUFFIX,happymeal.com.au
 DOMAIN-SUFFIX,mcdelivery.com.au

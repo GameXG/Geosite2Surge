@@ -574,9 +574,6 @@ DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ads.youtube.com
 #end include:youtube
 
-# All .and domains
-# and (TLD application withdrawn by Google)
-
 # All .chrome domains
 DOMAIN-SUFFIX,chrome
 
