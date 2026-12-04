@@ -394,6 +394,8 @@ DOMAIN-SUFFIX,sentry.music.163.com
 #end include:netease
 #include:openai @telemetry
 DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 #end include:openai

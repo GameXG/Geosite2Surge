@@ -195,6 +195,7 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 #end include:tiktok
 #include:trae
 #end include:trae
@@ -335,6 +336,7 @@ DOMAIN-SUFFIX,tr-west-1.myhuaweicloud.com    #土耳其-伊斯坦布尔
 DOMAIN-SUFFIX,us-east-1.myhuaweicloud.com    #北美-亚特兰大-废弃
 #end include:huaweicloud
 DOMAIN-SUFFIX,dbankcloud.ru
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 #end include:huawei
 #include:hypergryph @!cn
 DOMAIN-SUFFIX,gryphline.cn
@@ -531,6 +533,7 @@ DOMAIN-SUFFIX,tencent.com.hk
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
 DOMAIN,wetv.qq.com
+DOMAIN-SUFFIX,htrace.wetvinfo.com
 #end include:tencent
 #include:vivo @!cn
 DOMAIN-SUFFIX,vivoglobal.com
