@@ -1362,7 +1362,16 @@ DOMAIN-SUFFIX,wtzw.com
 #end include:qimao
 #include:qingtingfm
 DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qingtingfm.com
 DOMAIN-SUFFIX,qtfm.cn
+
+# Ads
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
+DOMAIN-SUFFIX,ad.qingting.fm
+DOMAIN-SUFFIX,ad.qtfm.cn
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 #end include:qingtingfm
 #include:sakurafrp
 # Sakura Frp 由 南京帕斯琪信息科技有限公司 运营
