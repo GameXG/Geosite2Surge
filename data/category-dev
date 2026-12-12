@@ -698,6 +698,12 @@ DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sentry-cdn.com
 #end include:sentry
+#include:sourceforge
+DOMAIN-SUFFIX,sourceforge.com
+DOMAIN-SUFFIX,sourceforge.net
+DOMAIN-SUFFIX,sf.net
+DOMAIN-SUFFIX,fsdn.com
+#end include:sourceforge
 #include:sourcehut
 DOMAIN-SUFFIX,sourcehut.org
 DOMAIN-SUFFIX,sr.ht
