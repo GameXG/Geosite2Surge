@@ -5,6 +5,8 @@ import os from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
+import { buildSite } from "./site.js";
+
 const DEFAULT_REPO = "GameXG/Geosite2Surge";
 const DEFAULT_BRANCH = "main";
 const DEFAULT_UPSTREAM = "https://github.com/v2fly/domain-list-community";
@@ -26,6 +28,7 @@ export function buildGeosite2Surge(options = {}) {
   const branch = options.branch ?? process.env.GITHUB_REF_NAME ?? DEFAULT_BRANCH;
   const rawBaseUrl = options.rawBaseUrl ?? makeDefaultRawBaseUrl(cwd, outDir, repo, branch);
   const writeReadme = options.writeReadme ?? true;
+  const siteDir = options.siteDir ?? process.env.SITE_DIR;
 
   const sources = loadSourceLists(dataDir);
   prepareOutputDirectory(outDir, dataDir);
@@ -59,16 +62,29 @@ export function buildGeosite2Surge(options = {}) {
       makeReadme({
         names,
         rawBaseUrl,
-        upstreamUrl: DEFAULT_UPSTREAM
+        upstreamUrl: DEFAULT_UPSTREAM,
+        panelUrl: options.panelUrl ?? makeDefaultPanelUrl(repo)
       }),
       "utf8"
     );
   }
 
+  const site = siteDir
+    ? buildSite({
+        dataDir: outDir,
+        siteDir,
+        rawBaseUrl,
+        repo,
+        branch,
+        generatedAt: options.generatedAt
+      })
+    : null;
+
   return {
     dataDir,
     outDir,
     readmePath,
+    site,
     files: names.length,
     rules: ruleCount,
     sourceFiles: sourceNames.length,
@@ -423,13 +439,23 @@ function makeDefaultRawBaseUrl(cwd, outDir, repo, branch) {
   return `https://raw.githubusercontent.com/${repo}/refs/heads/${branch}/${outPath}`;
 }
 
-function makeReadme({ names, rawBaseUrl, upstreamUrl }) {
+function makeDefaultPanelUrl(repo) {
+  const [owner, name] = String(repo).split("/");
+  if (!owner || !name) {
+    return "";
+  }
+
+  return `https://${owner.toLowerCase()}.github.io/${name}/`;
+}
+
+function makeReadme({ names, rawBaseUrl, upstreamUrl, panelUrl }) {
   const baseUrl = rawBaseUrl.replace(/\/+$/, "");
   const lines = [
     "# Geosite2Surge",
     "Geosite to Surge rule converter",
     "",
     `Upstream: ${upstreamUrl}`,
+    ...(panelUrl ? [`Panel: ${panelUrl}`] : []),
     "",
     "## Usage",
     "```",
@@ -479,6 +505,10 @@ function parseArgs(argv) {
       options.branch = readValue();
     } else if (arg === "--raw-base-url") {
       options.rawBaseUrl = readValue();
+    } else if (arg === "--site-dir") {
+      options.siteDir = readValue();
+    } else if (arg === "--panel-url") {
+      options.panelUrl = readValue();
     } else if (arg === "--no-readme") {
       options.writeReadme = false;
     } else if (arg === "--quiet") {
@@ -500,6 +530,8 @@ Options:
   --repo <owner/name>    GitHub repository used in README raw URLs
   --branch <name>        branch used in README raw URLs
   --raw-base-url <url>   explicit base URL for generated rule files
+  --site-dir <path>      output directory for the static panel site
+  --panel-url <url>      panel URL shown in README (defaults to GitHub Pages)
   --readme <path>        README path to update
   --no-readme            skip README generation
   --quiet                suppress summary output
@@ -541,7 +573,8 @@ if (isMainModule()) {
     const result = buildGeosite2Surge(options);
     if (!options.quiet) {
       console.log(
-        `Converted ${result.sourceFiles} source files into ${result.files} Surge rule files (${result.rules} rules).`
+        `Converted ${result.sourceFiles} source files into ${result.files} Surge rule files (${result.rules} rules).` +
+          (result.site ? ` Built static site into ${result.site.siteDir}.` : "")
       );
     }
   } catch (error) {

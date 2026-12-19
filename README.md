@@ -3,6 +3,8 @@ Geosite to Surge rule converter
 
 Upstream: https://github.com/v2fly/domain-list-community
 
+Panel: https://gamexg.github.io/Geosite2Surge/
+
 ## Usage
 ```
 geosite:google

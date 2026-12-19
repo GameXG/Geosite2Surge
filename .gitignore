@@ -44,10 +44,12 @@ jspm_packages/
 
 # Generated output
 data/
+site/
 
 # iCloud conflict copies
 .gitignore [0-9]*
 data/* [0-9]*
+site/* [0-9]*
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/

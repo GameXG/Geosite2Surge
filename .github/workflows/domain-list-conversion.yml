@@ -8,12 +8,21 @@ on:
     - cron: "*/30 * * * *"
   workflow_dispatch:
 
+concurrency:
+  group: domain-list-conversion
+  cancel-in-progress: false
+
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   convert:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -33,9 +42,10 @@ jobs:
         run: git clone --depth 1 https://github.com/v2fly/domain-list-community.git /tmp/domain-list-community
 
       - name: Convert geosite data
-        run: npm run build -- --data-dir /tmp/domain-list-community/data --out-dir data --branch main
+        run: npm run build -- --data-dir /tmp/domain-list-community/data --out-dir data --branch main --site-dir site
 
       - name: Publish generated rules
+        id: publish
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
@@ -44,7 +54,24 @@ jobs:
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "Update domain list data [skip ci]"
             git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Configure GitHub Pages
+        if: github.event_name != 'schedule' || steps.publish.outputs.changed == 'true'
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'schedule' || steps.publish.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: github.event_name != 'schedule' || steps.publish.outputs.changed == 'true'
+        uses: actions/deploy-pages@v5
