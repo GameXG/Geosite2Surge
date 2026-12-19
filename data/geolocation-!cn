@@ -322,10 +322,24 @@ DOMAIN-SUFFIX,qwenlm.ai
 # Tabbit
 DOMAIN-SUFFIX,tabbit.ai
 
+# Lovable
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
+
+# Suno
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+
+# v0 (Vercel)
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
+
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,chutes.ai
 DOMAIN-SUFFIX,clawhub.ai
 DOMAIN-SUFFIX,cline.bot
@@ -1819,7 +1833,7 @@ DOMAIN-SUFFIX,volvotruckrental.be
 DOMAIN-SUFFIX,udtrucksmeena.com
 #end include:volvo
 
-# Bank & Finance
+# Bank & Finance & Payment
 #include:category-finance
 # DO NOT include:category-bank-cn
 #include:category-bank-ir
@@ -2597,50 +2611,6 @@ DOMAIN-SUFFIX,lbctrl.com
 DOMAIN-SUFFIX,lbkrs.com
 DOMAIN-SUFFIX,wbrks.com
 #end include:longbridge
-#include:n26
-DOMAIN-SUFFIX,n26.com
-DOMAIN-SUFFIX,number26.de
-DOMAIN-SUFFIX,tech26.de
-#end include:n26
-#include:schwab
-# 嘉信理财
-DOMAIN-SUFFIX,aboutschwab.com
-DOMAIN-SUFFIX,schwab.co.uk
-DOMAIN-SUFFIX,schwab.com
-DOMAIN-SUFFIX,schwab.com.hk
-DOMAIN-SUFFIX,schwab.com.sg
-DOMAIN-SUFFIX,schwabassetmanagement.com
-DOMAIN-SUFFIX,schwabcdn.com
-DOMAIN-SUFFIX,schwabplan.com
-DOMAIN-SUFFIX,thinkorswim.com
-#end include:schwab
-#include:standardchartered
-DOMAIN-SUFFIX,sc.com
-DOMAIN-SUFFIX,standardchartered.com
-DOMAIN,standchartbank.sc.omtrdc.net
-DOMAIN,standchartbank.tt.omtrdc.net
-#end include:standardchartered
-#include:stripe
-DOMAIN-SUFFIX,link.com
-DOMAIN-SUFFIX,stripe-terminal-local-reader.net
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,stripe.dev
-DOMAIN-SUFFIX,stripe.events
-DOMAIN-SUFFIX,stripe.global
-DOMAIN-SUFFIX,stripe.network
-DOMAIN-SUFFIX,stripecdn.com
-#end include:stripe
-#include:wise
-DOMAIN-SUFFIX,transferwise.com
-DOMAIN-SUFFIX,wise.com
-#end include:wise
-
-DOMAIN-SUFFIX,firstrade.com
-DOMAIN-SUFFIX,fxcorporate.com
-DOMAIN-SUFFIX,jivara.global
-DOMAIN-SUFFIX,mql5.com
-DOMAIN-SUFFIX,tradingview.com
-#end include:category-finance
 #include:mastercard
 DOMAIN-SUFFIX,mastercard.ae
 DOMAIN-SUFFIX,mastercard.at
@@ -2845,6 +2815,11 @@ DOMAIN-SUFFIX,travelexmoneycard.com
 DOMAIN-SUFFIX,bidvestbank.co.za
 DOMAIN-SUFFIX,worldcurrencycard.co.za
 #end include:mastercard
+#include:n26
+DOMAIN-SUFFIX,n26.com
+DOMAIN-SUFFIX,number26.de
+DOMAIN-SUFFIX,tech26.de
+#end include:n26
 #include:paypal
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
@@ -3107,6 +3082,18 @@ DOMAIN-SUFFIX,xoomcom.com
 
 DOMAIN,venmo.s3.amazonaws.com
 #end include:paypal
+#include:schwab
+# 嘉信理财
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.com.sg
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,thinkorswim.com
+#end include:schwab
 #include:softbank
 # All .softbank domains
 DOMAIN-SUFFIX,softbank
@@ -3131,6 +3118,22 @@ DOMAIN-SUFFIX,softbankusa.net
 DOMAIN-SUFFIX,softbankventuresasia.com
 DOMAIN-SUFFIX,softbankworld.com
 #end include:softbank
+#include:standardchartered
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com
+DOMAIN,standchartbank.sc.omtrdc.net
+DOMAIN,standchartbank.tt.omtrdc.net
+#end include:standardchartered
+#include:stripe
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,stripe-terminal-local-reader.net
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.dev
+DOMAIN-SUFFIX,stripe.events
+DOMAIN-SUFFIX,stripe.global
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+#end include:stripe
 #include:visa
 DOMAIN-SUFFIX,visa.be
 DOMAIN-SUFFIX,visa.ca
@@ -3299,8 +3302,18 @@ DOMAIN-SUFFIX,visasavingsedge.ca
 DOMAIN-SUFFIX,visasignature.co.kr
 DOMAIN-SUFFIX,visb.org
 #end include:visa
-## アプリペイ
+#include:wise
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com
+#end include:wise
+
 DOMAIN-SUFFIX,app-pay.jp
+DOMAIN-SUFFIX,firstrade.com
+DOMAIN-SUFFIX,fxcorporate.com
+DOMAIN-SUFFIX,jivara.global
+DOMAIN-SUFFIX,mql5.com
+DOMAIN-SUFFIX,tradingview.com
+#end include:category-finance
 
 # CDN companies & Services
 #include:category-cdn-!cn
@@ -5405,6 +5418,10 @@ DOMAIN-SUFFIX,fflnk.net
 DOMAIN-SUFFIX,ggsel.com
 DOMAIN-SUFFIX,ggsel.net
 #end include:ggsel
+#include:goqsystem
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
+#end include:goqsystem
 #include:gucci
 # All .gucci domains
 DOMAIN-SUFFIX,gucci
@@ -20791,35 +20808,6 @@ DOMAIN-SUFFIX,twilio.com
 DOMAIN-SUFFIX,twilio.jp
 DOMAIN-SUFFIX,tytch.com
 #end include:twilio
-#include:vercel
-DOMAIN-SUFFIX,ai-sdk.dev
-DOMAIN-SUFFIX,err.sh
-DOMAIN-SUFFIX,hyper.is
-DOMAIN-SUFFIX,nextjs.org
-DOMAIN-SUFFIX,now.sh
-DOMAIN-SUFFIX,skills.sh
-DOMAIN-SUFFIX,static.fun
-DOMAIN-SUFFIX,title.sh
-DOMAIN-SUFFIX,turborepo.org
-DOMAIN-SUFFIX,vercel-dns.com
-DOMAIN-SUFFIX,vercel-status.com
-DOMAIN-SUFFIX,vercel.app
-DOMAIN-SUFFIX,vercel.blog
-DOMAIN-SUFFIX,vercel.com
-DOMAIN-SUFFIX,vercel.dev
-DOMAIN-SUFFIX,vercel.events
-DOMAIN-SUFFIX,vercel.live
-DOMAIN-SUFFIX,vercel.pub
-DOMAIN-SUFFIX,vercel.sh
-DOMAIN-SUFFIX,vercel.store
-DOMAIN-SUFFIX,zeit-world.co.uk
-DOMAIN-SUFFIX,zeit-world.com
-DOMAIN-SUFFIX,zeit-world.net
-DOMAIN-SUFFIX,zeit-world.org
-DOMAIN-SUFFIX,zeit.co
-DOMAIN-SUFFIX,zeit.sh
-DOMAIN-SUFFIX,zeitworld.com
-#end include:vercel
 #include:zendesk
 DOMAIN-SUFFIX,outbound.io
 DOMAIN-SUFFIX,zdassets.com
@@ -21713,6 +21701,42 @@ DOMAIN-SUFFIX,unityads.unity3d.com
 DOMAIN-SUFFIX,v8.dev
 DOMAIN-SUFFIX,v8project.org
 #end include:v8
+#include:vercel
+DOMAIN-SUFFIX,ai-sdk.dev
+DOMAIN-SUFFIX,err.sh
+DOMAIN-SUFFIX,hyper.is
+DOMAIN-SUFFIX,nextjs.org
+DOMAIN-SUFFIX,now.sh
+DOMAIN-SUFFIX,skills.sh
+DOMAIN-SUFFIX,static.fun
+DOMAIN-SUFFIX,title.sh
+DOMAIN-SUFFIX,turborepo.dev
+DOMAIN-SUFFIX,turborepo.org
+DOMAIN-SUFFIX,vercel-dns.com
+DOMAIN-SUFFIX,vercel-insights.com
+DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
+DOMAIN-SUFFIX,vercel.app
+DOMAIN-SUFFIX,vercel.blog
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel.dev
+DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.live
+DOMAIN-SUFFIX,vercel.pub
+DOMAIN-SUFFIX,vercel.sh
+DOMAIN-SUFFIX,vercel.store
+DOMAIN-SUFFIX,zeit-world.co.uk
+DOMAIN-SUFFIX,zeit-world.com
+DOMAIN-SUFFIX,zeit-world.net
+DOMAIN-SUFFIX,zeit-world.org
+DOMAIN-SUFFIX,zeit.co
+DOMAIN-SUFFIX,zeit.sh
+DOMAIN-SUFFIX,zeitworld.com
+
+# v0
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
+#end include:vercel
 #include:webflow
 DOMAIN-SUFFIX,webflow-ext.com
 DOMAIN-SUFFIX,webflow.com
@@ -21834,6 +21858,7 @@ DOMAIN-SUFFIX,rockylinux.org
 DOMAIN-SUFFIX,rpmfusion.org
 DOMAIN-SUFFIX,scientificlinux.org
 DOMAIN-SUFFIX,scoop.sh
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
 DOMAIN-SUFFIX,sqlite.org

@@ -949,6 +949,10 @@ DOMAIN-SUFFIX,fflnk.net
 DOMAIN-SUFFIX,ggsel.com
 DOMAIN-SUFFIX,ggsel.net
 #end include:ggsel
+#include:goqsystem
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
+#end include:goqsystem
 #include:gucci
 # All .gucci domains
 DOMAIN-SUFFIX,gucci
