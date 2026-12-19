@@ -81,7 +81,11 @@ test("builds static panel site alongside Surge rule files", (t) => {
   assert.match(google, /data-copy-target="#rules-text"/);
 
   const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
-  assert.match(readme, /Panel: https:\/\/owner\.github\.io\/repo\//);
+  assert.match(readme, /打开 Geosite2Surge 面板/);
+  assert.match(readme, /https:\/\/owner\.github\.io\/repo\//);
+  assert.match(readme, /RULE-SET,https:\/\/raw\.githubusercontent\.com\/owner\/repo\/refs\/heads\/main\/data\/google,PROXY/);
+  assert.doesNotMatch(readme, /## Rules/);
+  assert.match(readme, /[\d,]+ 条规则/);
 });
 
 test("loadGeneratedLists skips iCloud conflict copies and extracts metadata", (t) => {
