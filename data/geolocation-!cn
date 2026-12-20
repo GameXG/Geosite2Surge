@@ -322,6 +322,9 @@ DOMAIN-SUFFIX,qwenlm.ai
 # Tabbit
 DOMAIN-SUFFIX,tabbit.ai
 
+# Kling
+DOMAIN-SUFFIX,kling.ai
+
 # Lovable
 DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
@@ -30314,6 +30317,17 @@ DOMAIN-SUFFIX,whynotbi.com
 
 DOMAIN-SUFFIX,mindgeek.com
 #end include:mindgeek
+#include:mrbeast
+# https://en.wikipedia.org/wiki/MrBeast
+DOMAIN-SUFFIX,beastgames.com
+DOMAIN-SUFFIX,beastphilanthropy.org
+DOMAIN-SUFFIX,feastables.com
+DOMAIN-SUFFIX,lunchly.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
+DOMAIN-SUFFIX,themostdangerousgames.com
+#end include:mrbeast
 #include:motorola
 # source: https://crt.sh/?id=26260477772
 DOMAIN-SUFFIX,hellomoto.com

@@ -5810,6 +5810,8 @@ DOMAIN-SUFFIX,yoma.cn
 #end include:trae
 #include:xiaomi-ai
 DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomimimo.com
 #end include:xiaomi-ai
@@ -5844,8 +5846,8 @@ DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
 
-# 文心一言
-DOMAIN-SUFFIX,yiyan.baidu.com
+# 百度文心助手
+DOMAIN-SUFFIX,wenxin.baidu.com
 
 # DuMate
 DOMAIN-SUFFIX,dumate.cn
@@ -5853,6 +5855,9 @@ DOMAIN-SUFFIX,dumate.cn
 # 秒哒
 DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,miaoda.cn
+
+# 法行宝
+DOMAIN-SUFFIX,faxingbao.com
 
 # MCP World
 DOMAIN-SUFFIX,mcpworld.com
@@ -5889,6 +5894,8 @@ DOMAIN-SUFFIX,workbuddy.cn
 DOMAIN-SUFFIX,workbuddy.host
 # 腾讯混元
 DOMAIN-SUFFIX,hunyuan.tencent.com
+# Marvis
+DOMAIN-SUFFIX,marvis.qq.com
 # 元宝
 DOMAIN-SUFFIX,yuanbao.tencent.com
 # 腾讯元器
@@ -5909,9 +5916,6 @@ DOMAIN,ai.zhaomi.cn
 
 # 妙言AI 冀ICP备20012219号-3
 DOMAIN-SUFFIX,miaoyanai.com
-
-# 法行宝 (百度)
-DOMAIN-SUFFIX,faxingbao.com
 
 # 可灵AI（快手）
 DOMAIN-SUFFIX,kechuangai.com
@@ -5971,6 +5975,14 @@ DOMAIN-SUFFIX,favonis.space
 
 # 实在智能
 DOMAIN-SUFFIX,ai-indeed.com
+
+# 阶跃星辰
+DOMAIN-SUFFIX,stepfun.com
+
+# 云知声
+DOMAIN-SUFFIX,hivoice.cn
+DOMAIN-SUFFIX,unisound.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 #end include:category-ai-cn
 #include:category-collaborate-cn
 # 远程桌面/远程组网
@@ -10182,6 +10194,8 @@ DOMAIN-SUFFIX,email.cn
 #include:xiaomi @-!cn
 #include:xiaomi-ai
 DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomimimo.com
 #end include:xiaomi-ai
