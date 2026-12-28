@@ -1025,6 +1025,7 @@ DOMAIN-SUFFIX,tdsdk.cpatrk.net
 #end include:tendcloud
 #include:twitter @ads
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,o30969.ingest.us.sentry.io
 #end include:twitter
 #include:unity @ads
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com

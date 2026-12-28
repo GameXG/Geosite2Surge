@@ -4105,6 +4105,7 @@ DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telega.one
@@ -10073,6 +10074,11 @@ DOMAIN-SUFFIX,rutrk.org
 DOMAIN-SUFFIX,soyjak.party
 DOMAIN-SUFFIX,soyjak.st
 #end include:soyjakparty
+#include:v2ex
+DOMAIN-SUFFIX,v2ex.co
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
+#end include:v2ex
 #include:xda
 DOMAIN-SUFFIX,xda-cdn.com
 DOMAIN-SUFFIX,xda-developers.com
@@ -10097,8 +10103,6 @@ DOMAIN-SUFFIX,questionablequesting.com
 DOMAIN-SUFFIX,safechat.com
 DOMAIN-SUFFIX,sis001.com
 DOMAIN-SUFFIX,spacebattles.com
-DOMAIN-SUFFIX,v2ex.co
-DOMAIN-SUFFIX,v2ex.com
 #end include:category-forums
 #include:category-social-media-!cn
 # This list contains social media platforms outside China mainland.
@@ -10708,6 +10712,8 @@ DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,x.com
+
+DOMAIN,o30969.ingest.us.sentry.io
 #end include:twitter
 #include:vk
 # Use `geosite:mailru-group` if you want to match the entire VK Group

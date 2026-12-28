@@ -144,6 +144,11 @@ DOMAIN-SUFFIX,rutrk.org
 DOMAIN-SUFFIX,soyjak.party
 DOMAIN-SUFFIX,soyjak.st
 #end include:soyjakparty
+#include:v2ex
+DOMAIN-SUFFIX,v2ex.co
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
+#end include:v2ex
 #include:xda
 DOMAIN-SUFFIX,xda-cdn.com
 DOMAIN-SUFFIX,xda-developers.com
@@ -168,5 +173,3 @@ DOMAIN-SUFFIX,questionablequesting.com
 DOMAIN-SUFFIX,safechat.com
 DOMAIN-SUFFIX,sis001.com
 DOMAIN-SUFFIX,spacebattles.com
-DOMAIN-SUFFIX,v2ex.co
-DOMAIN-SUFFIX,v2ex.com
