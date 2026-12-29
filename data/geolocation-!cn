@@ -30930,6 +30930,7 @@ DOMAIN-SUFFIX,rzr.to
 DOMAIN-SUFFIX,reg.cloud
 DOMAIN-SUFFIX,reg.com
 DOMAIN-SUFFIX,reg.ru
+DOMAIN-SUFFIX,regprivate.ru
 #end include:regru
 #include:rostelecom
 #include:wink
