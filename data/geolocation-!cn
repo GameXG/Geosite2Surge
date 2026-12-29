@@ -137,6 +137,7 @@ DOMAIN,appsgenaiserver-pa.googleapis.com
 
 # Google Search AI Mode
 DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,google.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -269,6 +270,10 @@ DOMAIN,pplx-res.cloudinary.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
 #end include:poe
+#include:suno
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+#end include:suno
 #include:windsurf
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,codeiumdata.com
@@ -333,10 +338,6 @@ DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,lovableproject.com
-
-# Suno
-DOMAIN-SUFFIX,suno.ai
-DOMAIN-SUFFIX,suno.com
 
 # v0 (Vercel)
 DOMAIN-SUFFIX,v0.app
@@ -4443,6 +4444,7 @@ DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,mexcsensors.com
 DOMAIN-SUFFIX,mytokenapi.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nodereal.io
 DOMAIN-SUFFIX,oasis.io
 DOMAIN-SUFFIX,onemoment.cc
@@ -7397,6 +7399,7 @@ DOMAIN-SUFFIX,honkaiimpact3.com
 
 # 星穹鐵道
 DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,starrails.com
 
 # 短網址
 DOMAIN-SUFFIX,hoyo.link
@@ -9278,6 +9281,10 @@ DOMAIN-SUFFIX,subscene.com
 # Subscene image hosting site
 DOMAIN,i.jeded.com
 #end include:subscene
+#include:suno
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+#end include:suno
 #include:tidal
 DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tidalhifi.com
@@ -9326,6 +9333,10 @@ DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 #end include:tiktok
 #include:tmdb
@@ -10700,7 +10711,6 @@ DOMAIN-SUFFIX,twitpic.com
 DOMAIN-SUFFIX,twitter.biz
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twitter.jp
-DOMAIN-SUFFIX,twitter.map.fastly.net
 DOMAIN-SUFFIX,twittercommunity.com
 DOMAIN-SUFFIX,twitterflightschool.com
 DOMAIN-SUFFIX,twitterinc.com
@@ -10713,6 +10723,9 @@ DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,x.com
 
+DOMAIN-SUFFIX,twitter.map.fastly.net
+
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 #end include:twitter
 #include:vk
@@ -10787,10 +10800,12 @@ DOMAIN-SUFFIX,truthsocial.com
 # * We can not make a comprehensive domain list of all Mastodon instances.
 # * Many more dynamic/random instance domains are not listed here.
 # * geosite:mastodon is not provided to avoid creating excessive expectations among users.
+DOMAIN-SUFFIX,alive.bar
 DOMAIN-SUFFIX,joinmastodon.org
 DOMAIN-SUFFIX,mastodon.online
 DOMAIN-SUFFIX,mastodon.social
 DOMAIN-SUFFIX,pawoo.net
+DOMAIN-SUFFIX,utopia.cool
 #end include:category-social-media-!cn
 
 # Media & News & Press
@@ -21088,16 +21103,17 @@ DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,canonical.com
 #end include:canonical
 #include:category-container
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,quay.io
+
+DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,registry.gitlab.com
 DOMAIN-SUFFIX,registry.k8s.io
-
 
 DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
 #end include:category-container
@@ -21323,26 +21339,7 @@ DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 
 # Azure Blob Storage
-DOMAIN,productionresultssa0.blob.core.windows.net
-DOMAIN,productionresultssa1.blob.core.windows.net
-DOMAIN,productionresultssa2.blob.core.windows.net
-DOMAIN,productionresultssa3.blob.core.windows.net
-DOMAIN,productionresultssa4.blob.core.windows.net
-DOMAIN,productionresultssa5.blob.core.windows.net
-DOMAIN,productionresultssa6.blob.core.windows.net
-DOMAIN,productionresultssa7.blob.core.windows.net
-DOMAIN,productionresultssa8.blob.core.windows.net
-DOMAIN,productionresultssa9.blob.core.windows.net
-DOMAIN,productionresultssa10.blob.core.windows.net
-DOMAIN,productionresultssa11.blob.core.windows.net
-DOMAIN,productionresultssa12.blob.core.windows.net
-DOMAIN,productionresultssa13.blob.core.windows.net
-DOMAIN,productionresultssa14.blob.core.windows.net
-DOMAIN,productionresultssa15.blob.core.windows.net
-DOMAIN,productionresultssa16.blob.core.windows.net
-DOMAIN,productionresultssa17.blob.core.windows.net
-DOMAIN,productionresultssa18.blob.core.windows.net
-DOMAIN,productionresultssa19.blob.core.windows.net
+DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
 
 # Telemetry
 DOMAIN-SUFFIX,cafe.github.com
@@ -21824,6 +21821,9 @@ DOMAIN-SUFFIX,wordpress.tv
 DOMAIN-SUFFIX,wp-themes.com
 DOMAIN-SUFFIX,wp.com
 DOMAIN-SUFFIX,wpvip.com
+
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 #end include:wordpress
 
 DOMAIN-SUFFIX,adventofcode.com
@@ -22491,6 +22491,7 @@ DOMAIN,appsgenaiserver-pa.googleapis.com
 
 # Google Search AI Mode
 DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,google.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -25635,6 +25636,7 @@ DOMAIN,amp-api.apps.apple.com
 DOMAIN,api-edge.apps.apple.com
 DOMAIN,communities.apple.com
 DOMAIN,configuration.ls.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,discussionschinese.apple.com
 DOMAIN,fides-pol.apple.com
 DOMAIN,gspe12-cn-ssl.ls.apple.com
@@ -29464,6 +29466,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -29506,7 +29509,7 @@ DOMAIN-SUFFIX,cosmosdb.net
 DOMAIN-SUFFIX,devopsms.com
 DOMAIN-SUFFIX,gotcosmos.com
 DOMAIN-SUFFIX,hdinsightservices.cn
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,management-azure-devices-int.net
 DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX,management-azure-devices.cn
@@ -29564,8 +29567,6 @@ DOMAIN-SUFFIX,azchcdns.com
 
 DOMAIN,azure.microsoft.com
 DOMAIN,azuremarketplace.microsoft.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
 
 # Azure DNS
 DOMAIN-SUFFIX,azure-dns.cn
@@ -29585,6 +29586,9 @@ DOMAIN-SUFFIX,azure-dns-7.cn
 DOMAIN-SUFFIX,azure-dns-8.cn
 DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-dns-10.cn
+
+# Telemetry
+DOMAIN-SUFFIX,applicationinsights.azure.com
 #end include:azure
 #include:bing
 # All .bing domains
@@ -29694,26 +29698,7 @@ DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 
 # Azure Blob Storage
-DOMAIN,productionresultssa0.blob.core.windows.net
-DOMAIN,productionresultssa1.blob.core.windows.net
-DOMAIN,productionresultssa2.blob.core.windows.net
-DOMAIN,productionresultssa3.blob.core.windows.net
-DOMAIN,productionresultssa4.blob.core.windows.net
-DOMAIN,productionresultssa5.blob.core.windows.net
-DOMAIN,productionresultssa6.blob.core.windows.net
-DOMAIN,productionresultssa7.blob.core.windows.net
-DOMAIN,productionresultssa8.blob.core.windows.net
-DOMAIN,productionresultssa9.blob.core.windows.net
-DOMAIN,productionresultssa10.blob.core.windows.net
-DOMAIN,productionresultssa11.blob.core.windows.net
-DOMAIN,productionresultssa12.blob.core.windows.net
-DOMAIN,productionresultssa13.blob.core.windows.net
-DOMAIN,productionresultssa14.blob.core.windows.net
-DOMAIN,productionresultssa15.blob.core.windows.net
-DOMAIN,productionresultssa16.blob.core.windows.net
-DOMAIN,productionresultssa17.blob.core.windows.net
-DOMAIN,productionresultssa18.blob.core.windows.net
-DOMAIN,productionresultssa19.blob.core.windows.net
+DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
 
 # Telemetry
 DOMAIN-SUFFIX,cafe.github.com
@@ -30193,6 +30178,7 @@ DOMAIN-SUFFIX,vsallin.net
 DOMAIN-SUFFIX,wbd.ms
 DOMAIN-SUFFIX,what-fan.net
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
@@ -31254,6 +31240,10 @@ DOMAIN-SUFFIX,spaceship.com
 DOMAIN-SUFFIX,st.com
 DOMAIN-SUFFIX,stmicroelectronics.com.cn
 #end include:st
+#include:suno
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+#end include:suno
 #include:synology
 DOMAIN-SUFFIX,gofile.me
 DOMAIN-SUFFIX,quickconnect.to

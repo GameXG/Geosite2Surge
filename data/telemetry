@@ -48,9 +48,7 @@ DOMAIN-SUFFIX,sr-client-cfg.eu.amplitude.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,stats.avito.ru
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,fclog.baidu.com
 DOMAIN-SUFFIX,pimlog.baidu.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
@@ -183,6 +181,8 @@ DOMAIN-SUFFIX,badjs.weixinbridge.com
 DOMAIN-SUFFIX,monitor.music.qq.com
 DOMAIN-SUFFIX,report.tencentmusic.com
 DOMAIN-SUFFIX,stat.y.qq.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,alog.umeng.com
 DOMAIN-SUFFIX,alog.umengcloud.com
@@ -203,6 +203,8 @@ DOMAIN,analytics.wildberries.ru
 DOMAIN,marketplace-sentry.wb.ru
 DOMAIN,sentry.wb.ru
 DOMAIN,web-analytics.wildberries.ru
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,sentry.x5.ru
 DOMAIN-SUFFIX,collector.xhamster.com
 DOMAIN-SUFFIX,data.mistat.india.xiaomi.com

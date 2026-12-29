@@ -32,6 +32,7 @@ DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,instreet.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,hi-butterfly.cn
@@ -85,6 +86,7 @@ DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
 
@@ -98,8 +100,13 @@ DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
 
+# 魔搭 ModelScope
+DOMAIN-SUFFIX,modelscope.cn
+
 # 百度文心助手
+DOMAIN-SUFFIX,chat.baidu.com
 DOMAIN-SUFFIX,wenxin.baidu.com
+DOMAIN-SUFFIX,yiyan.baidu.com
 
 # DuMate
 DOMAIN-SUFFIX,dumate.cn
@@ -133,6 +140,7 @@ DOMAIN-SUFFIX,xinghuo.xfyun.cn
 
 # MiniMax
 DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 
@@ -235,3 +243,6 @@ DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,yunzhisheng.cn
+
+# 硅基流动
+DOMAIN-SUFFIX,siliconflow.cn

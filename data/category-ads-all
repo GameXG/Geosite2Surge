@@ -303,7 +303,9 @@ DOMAIN,rtlog5-applog.fqnovel.com
 #end include:lark-global
 #end include:lark
 #include:tiktok
-DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
 #end include:tiktok
 #include:trae
 #end include:trae
@@ -1029,6 +1031,7 @@ DOMAIN-SUFFIX,tdsdk.cpatrk.net
 #end include:tendcloud
 #include:twitter @ads
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 #end include:twitter
 #include:unity @ads
@@ -1210,7 +1213,6 @@ DOMAIN-SUFFIX,realsrv.com
 DOMAIN-SUFFIX,s4yxaqyq95.com
 DOMAIN-SUFFIX,shhs-ydd8x2.yjrmss.cn
 DOMAIN-SUFFIX,ssp.api.tappx.com
-DOMAIN-SUFFIX,static.hotjar.com
 DOMAIN-SUFFIX,static.javhd.com
 DOMAIN-SUFFIX,tm-banners.gamingadult.com
 DOMAIN-SUFFIX,trafficfactory.biz
@@ -1234,9 +1236,6 @@ DOMAIN-SUFFIX,pbmp.ali213.net
 # AppLovin
 DOMAIN-SUFFIX,applovin.com
 DOMAIN-SUFFIX,applvn.com
-
-# AppsFlyer
-DOMAIN-SUFFIX,appsflyersdk.com
 
 # hiido
 DOMAIN-SUFFIX,mlog.hiido.com
@@ -1339,15 +1338,6 @@ DOMAIN-SUFFIX,clearbit.com
 DOMAIN-SUFFIX,clearbitjs.com
 DOMAIN-SUFFIX,clearbitscripts.com
 #end include:clearbit
-#include:growingio
-# 北京易数科技
-DOMAIN-SUFFIX,datayi.cn
-DOMAIN-SUFFIX,gio.ren
-DOMAIN-SUFFIX,giocdn.com
-DOMAIN-SUFFIX,growin.cn
-DOMAIN-SUFFIX,growingio.cn
-DOMAIN-SUFFIX,growingio.com
-#end include:growingio
 #include:ogury
 DOMAIN-SUFFIX,ogury.co
 DOMAIN-SUFFIX,ogury.com
@@ -1366,18 +1356,6 @@ DOMAIN-SUFFIX,openxmarket.asia
 DOMAIN-SUFFIX,pubmatic.com
 DOMAIN-SUFFIX,pubmatic.co.jp
 #end include:pubmatic
-#include:segment
-DOMAIN-SUFFIX,segment.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,segmenthub.com
-DOMAIN-SUFFIX,segmentify.com
-#end include:segment
-#include:sentry
-DOMAIN-SUFFIX,getsentry.com
-DOMAIN-SUFFIX,sentry.dev
-DOMAIN-SUFFIX,sentry.io
-DOMAIN-SUFFIX,sentry-cdn.com
-#end include:sentry
 #include:supersonic
 DOMAIN-SUFFIX,ssacdn.com
 DOMAIN-SUFFIX,supersonic.com

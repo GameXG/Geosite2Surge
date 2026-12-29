@@ -1,7 +1,39 @@
 # This file contains domains for software telemetry, error reporting and diagnostics.
-#include:acfun @telemetry
-DOMAIN,apilog-web.acfun.cn
-#end include:acfun
+
+## Telemetry service providers
+#include:growingio
+# 北京易数科技
+DOMAIN-SUFFIX,datayi.cn
+DOMAIN-SUFFIX,gio.ren
+DOMAIN-SUFFIX,giocdn.com
+DOMAIN-SUFFIX,growin.cn
+DOMAIN-SUFFIX,growingio.cn
+DOMAIN-SUFFIX,growingio.com
+#end include:growingio
+#include:segment
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segmenthub.com
+DOMAIN-SUFFIX,segmentify.com
+#end include:segment
+#include:sentry
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,sentry-cdn.com
+#end include:sentry
+
+DOMAIN-SUFFIX,51.la
+DOMAIN-SUFFIX,appsflyer.com
+DOMAIN-SUFFIX,appsflyersdk.com
+DOMAIN-SUFFIX,bugsnag.com
+DOMAIN-SUFFIX,flurry.com
+DOMAIN-SUFFIX,freshmarketer.com
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,luckyorange.com
+DOMAIN-SUFFIX,mouseflow.com
+
+## Internal telemetry
 #include:adobe @telemetry
 #include:adobe-activation
 #end include:adobe-activation
@@ -87,16 +119,6 @@ DOMAIN-SUFFIX,m-adash.m.taobao.com
 DOMAIN-SUFFIX,retcode.taobao.com
 DOMAIN-SUFFIX,v6-adashx.ut.taobao.com
 #end include:alibaba
-#include:aliyun @telemetry
-DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
-DOMAIN-SUFFIX,adash.man.aliyuncs.com
-#end include:aliyun
-#include:amap @telemetry
-DOMAIN-SUFFIX,adashx.ut.amap.com
-DOMAIN-SUFFIX,dualstack-logs.amap.com
-DOMAIN-SUFFIX,logs.amap.com
-DOMAIN-SUFFIX,v6-adashx.ut.amap.com
-#end include:amap
 #include:amplitude @telemetry
 DOMAIN-SUFFIX,api-secure.amplitude.com
 DOMAIN-SUFFIX,api-secure.eu.amplitude.com
@@ -123,11 +145,6 @@ DOMAIN-SUFFIX,sr-client-cfg.eu.amplitude.com
 #include:avito @telemetry
 DOMAIN,stats.avito.ru
 #end include:avito
-#include:azure @telemetry
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
-#end include:azure
 #include:baidu @telemetry
 DOMAIN-SUFFIX,fclog.baidu.com
 DOMAIN-SUFFIX,pimlog.baidu.com
@@ -160,6 +177,8 @@ DOMAIN,rtlog5-applog.fqnovel.com
 #end include:lark-global
 #end include:lark
 #include:tiktok
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 #end include:tiktok
 #include:trae
 #end include:trae
@@ -172,9 +191,6 @@ DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,log.zijieapi.com
 #end include:bytedance
-#include:cainiao @telemetry
-DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
-#end include:cainiao
 #include:category-food-cn @telemetry
 #include:bestore
 #end include:bestore
@@ -223,14 +239,6 @@ DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN-SUFFIX,metrics.duolingo.com
 #end include:duolingo
-#include:dzen @telemetry
-DOMAIN-SUFFIX,log.dzen.ru
-#end include:dzen
-#include:eleme @telemetry
-DOMAIN-SUFFIX,adashx.ut.ele.me
-DOMAIN-SUFFIX,h-adashx.ut.ele.me
-DOMAIN-SUFFIX,v6-adashx.ut.ele.me
-#end include:eleme
 #include:firebase @telemetry
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,firebase-settings.crashlytics.com
@@ -238,30 +246,6 @@ DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
 DOMAIN,update.crashlytics.com
 #end include:firebase
-#include:fqnovel @telemetry
-DOMAIN,log3-applog-hl.fqnovel.com
-DOMAIN,log3-applog.fqnovel.com
-DOMAIN,log5-applog-hl.fqnovel.com
-DOMAIN,log5-applog.fqnovel.com
-DOMAIN,rtlog3-applog-hl.fqnovel.com
-DOMAIN,rtlog3-applog.fqnovel.com
-DOMAIN,rtlog5-applog-hl.fqnovel.com
-DOMAIN,rtlog5-applog.fqnovel.com
-#end include:fqnovel
-#include:github @telemetry
-#include:github-copilot
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
-#end include:github-copilot
-#include:npmjs
-#end include:npmjs
-DOMAIN-SUFFIX,cafe.github.com
-DOMAIN-SUFFIX,collector.github.com
-#end include:github
-#include:github-copilot @telemetry
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
-#end include:github-copilot
 #include:gog @telemetry
 DOMAIN-SUFFIX,insights-collector.gog.com
 #end include:gog
@@ -320,9 +304,7 @@ DOMAIN-SUFFIX,meitustat.com
 #end include:meitu
 #include:microsoft @telemetry
 #include:azure
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 #end include:azure
 #include:bing
 #end include:bing
@@ -363,10 +345,6 @@ DOMAIN-SUFFIX,data.microsoft.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
 DOMAIN-SUFFIX,nelreports.net
 #end include:microsoft
-#include:microsoft-dev @telemetry
-DOMAIN,dc.services.visualstudio.com
-DOMAIN,rt.services.visualstudio.com
-#end include:microsoft-dev
 #include:mihoyo-cn @telemetry
 DOMAIN-SUFFIX,log-upload.mihoyo.com
 #end include:mihoyo-cn
@@ -382,10 +360,6 @@ DOMAIN,sentry.popmechanic.ru
 DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN,incoming-telemetry.thunderbird.net
 #end include:mozilla
-#include:msn @telemetry
-DOMAIN-SUFFIX,browser.events.data.msn.cn
-DOMAIN-SUFFIX,browser.events.data.msn.com
-#end include:msn
 #include:netease @telemetry
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,crash.163.com
@@ -429,12 +403,6 @@ DOMAIN,metrics.21-school.ru
 DOMAIN,sentry.sberauto.com
 DOMAIN,tracing-http.megamarket.tech
 #end include:sber
-#include:sberbank @telemetry
-DOMAIN-SUFFIX,clickstream.sberbank.ru
-#end include:sberbank
-#include:shuqi @telemetry
-DOMAIN-SUFFIX,shuqistat.com
-#end include:shuqi
 #include:sina @telemetry
 DOMAIN-SUFFIX,beacon.sina.com.cn
 DOMAIN-SUFFIX,log.sina.cn
@@ -502,46 +470,11 @@ DOMAIN-SUFFIX,sngmta.qq.com
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,trace.qq.com
 #end include:tencent
-#include:tencent-dev @telemetry
-#include:cnb
-#end include:cnb
-#include:coding
-#end include:coding
-DOMAIN-SUFFIX,badjs.weixinbridge.com
-#end include:tencent-dev
-#include:tencent-tme @telemetry
-#include:kugou
-#end include:kugou
-#include:kuwo
-#end include:kuwo
-#include:ximalaya
-#end include:ximalaya
-DOMAIN-SUFFIX,monitor.music.qq.com
-DOMAIN-SUFFIX,report.tencentmusic.com
-DOMAIN-SUFFIX,stat.y.qq.com
-#end include:tencent-tme
-#include:umeng @telemetry
-DOMAIN-SUFFIX,alog.umeng.com
-DOMAIN-SUFFIX,alog.umengcloud.com
-DOMAIN-SUFFIX,alogs.umeng.com
-DOMAIN-SUFFIX,alogus.umeng.com
-DOMAIN-SUFFIX,cnlogs.umeng.com
-DOMAIN-SUFFIX,cnlogs.umengcloud.com
-DOMAIN-SUFFIX,plbslog.umeng.com
-DOMAIN-SUFFIX,ulogs.umeng.com
-DOMAIN-SUFFIX,ulogs.umengcloud.com
-#end include:umeng
 #include:unity @telemetry
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,perf.cloud.unity3d.com
 DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
 #end include:unity
-#include:vk @telemetry
-DOMAIN,stats.vk-portal.net
-#end include:vk
-#include:volcengine @telemetry
-DOMAIN-SUFFIX,volceapplog.com
-#end include:volcengine
 #include:wildberries @telemetry
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.wildberries.ru
@@ -549,6 +482,10 @@ DOMAIN,marketplace-sentry.wb.ru
 DOMAIN,sentry.wb.ru
 DOMAIN,web-analytics.wildberries.ru
 #end include:wildberries
+#include:wordpress @telemetry
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
+#end include:wordpress
 #include:x5 @telemetry
 DOMAIN,sentry.x5.ru
 #end include:x5
@@ -591,22 +528,7 @@ DOMAIN,mc.yandex.com
 DOMAIN,mc.yandex.net
 DOMAIN,mc.yango.com
 #end include:yandex
-#include:youku @telemetry
-DOMAIN-SUFFIX,adashx.ut.youku.com
-DOMAIN-SUFFIX,e.stat.ykimg.com
-DOMAIN-SUFFIX,h-adashx.ut.youku.com
-DOMAIN-SUFFIX,lstat.youku.com
-DOMAIN-SUFFIX,p-log.ykimg.com
-DOMAIN-SUFFIX,passport-log.youku.com
-DOMAIN-SUFFIX,s-adashx.ut.youku.com
-DOMAIN-SUFFIX,stat.youku.com
-DOMAIN-SUFFIX,statis.api.3g.youku.com
-DOMAIN-SUFFIX,v6-adashx.ut.youku.com
-#end include:youku
 #include:zhihu @telemetry
 DOMAIN-SUFFIX,crash2.zhihu.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
 #end include:zhihu
-
-DOMAIN-SUFFIX,51.la
-DOMAIN-SUFFIX,flurry.com
