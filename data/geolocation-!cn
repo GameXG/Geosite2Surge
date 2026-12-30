@@ -2286,6 +2286,7 @@ DOMAIN-SUFFIX,unicreditbank.ru
 DOMAIN-SUFFIX,pochtabank.ru    #subsidiary
 DOMAIN-SUFFIX,rncb.ru    #merged
 DOMAIN-SUFFIX,sbpvtb.ru
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
@@ -8815,6 +8816,7 @@ DOMAIN-SUFFIX,hbo.com.edgesuite.net
 DOMAIN-SUFFIX,hbo.map.fastly.net
 DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com
 DOMAIN-SUFFIX,hbomaxdash.s.llnwi.net
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 #end include:hbo
 #include:imdb
 # All .imdb domains

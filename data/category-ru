@@ -2484,7 +2484,6 @@ DOMAIN-SUFFIX,whoosh.bike
 #end include:whoosh
 #include:yadro
 DOMAIN-SUFFIX,yadro.com
-DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yadrocom.ru
 #end include:yadro
 #include:yandex
@@ -2948,6 +2947,7 @@ DOMAIN-SUFFIX,unicreditbank.ru
 DOMAIN-SUFFIX,pochtabank.ru    #subsidiary
 DOMAIN-SUFFIX,rncb.ru    #merged
 DOMAIN-SUFFIX,sbpvtb.ru
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
@@ -3260,6 +3260,7 @@ DOMAIN-SUFFIX,roistat.com
 DOMAIN-SUFFIX,targetads.io
 DOMAIN-SUFFIX,terratraf.com
 DOMAIN-SUFFIX,terratraf.io
+DOMAIN-SUFFIX,yadro.ru
 
 # Other services
 DOMAIN-SUFFIX,1440.space    #Russian aerospace company
