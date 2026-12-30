@@ -237,6 +237,7 @@ DOMAIN-SUFFIX,adslot.uc.cn
 #end include:uc
 #include:umeng
 DOMAIN-SUFFIX,cnzz.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,mobmore.com
 DOMAIN-SUFFIX,puata.info
 DOMAIN-SUFFIX,shujupie.com
