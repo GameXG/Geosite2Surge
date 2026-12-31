@@ -561,6 +561,7 @@ DOMAIN-SUFFIX,rednotecdn.com
 #end include:xiaomi-ai
 #include:xiaomi-iot
 #end include:xiaomi-iot
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,c.mi.com
 DOMAIN-SUFFIX,global.market.xiaomi.com
 #end include:xiaomi
